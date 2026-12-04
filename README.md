@@ -21,4 +21,4 @@ I build LLM applications that run locally and are designed to stay grounded: ret
 | [**EduPrep AI**](https://github.com/raziyathahira44-del/Eduprep-AI) | Exam-prep platform: AI-generated practice questions validated with Zod, timed mock tests, analytics and weak-topic recommendations, plus an admin review queue for AI content. | Next.js, TypeScript, Prisma, Groq |
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/raziya-thahira-b64739271/) · raziyathahira44@gmail.com
+[LinkedIn](https://www.linkedin.com/in/raziya-b-b64739271/) · raziyathahira44@gmail.com
